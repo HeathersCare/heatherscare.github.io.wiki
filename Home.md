@@ -1,1 +1,1 @@
-Welcome to the heatherscare.github.io wiki!
+Welcome to HeathersCare.us wiki! 
